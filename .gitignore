@@ -1,0 +1,18 @@
+# Secrets
+.env
+.env.save
+google-credentials.json
+register-org.sh
+
+# Dependencies
+node_modules/
+web/node_modules/
+
+# Build output
+web/dist/
+
+# Sessions
+web/sessions/
+
+# OS
+.DS_Store

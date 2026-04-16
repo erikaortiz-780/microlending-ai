@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "Salesforce DX": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@salesforce/mcp",
+        "--orgs", "microlending-prod",
+        "--toolsets", "data,core"
+      ]
+    }
+  }
+}
